@@ -1,0 +1,1 @@
+[Libro utlizado](https://www.scrummanager.com/bok/index.php?title=Scrum_Manager_BoK)
